@@ -24,7 +24,7 @@ dependencies = [
     # refused before the upload handlers run; before it, /sources/upload created an empty
     # source and /replace emptied one (tests/unit/test_upload_no_file_selected.py).
     "fastapi>=0.150,<0.163",
-    "starlette>=1.3.1,<1.11",
+    "starlette>=1.3.1,<1.12",
     "uvicorn[standard]>=0.32",
     "sqlalchemy[asyncio]>=2.0.36",
     "asyncpg>=0.30",
@@ -93,8 +93,8 @@ dev = [
     # zero repo changes (live-caught twice: 2026-08-18 `86b83f3`, and again on the
     # 2026-08-19 run for 9ed4f2c). Bump deliberately: upgrade the pin, reformat, and
     # fix findings in the same commit.
-    "ruff==0.17.6",
-    "mypy==2.4.1",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
     "bandit==1.9.4",
     "pip-audit>=2.7",
     "detect-secrets>=1.5",
